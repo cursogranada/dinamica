@@ -1,0 +1,64 @@
+  /* Estilos básicos para la demostración de la modularización */
+        body { font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #d8d6d6; }
+        header { background: #333; 
+            color: white; 
+            padding: 1em 0; 
+            text-align: center; }
+        nav ul { list-style: none; 
+            padding: 0; }
+        nav ul li { display: inline; 
+            margin: 0 10px; }
+        nav a { color: white; 
+            text-decoration: none; }
+
+
+        .contenedor { width: 90%; 
+            margin: 20px auto; 
+            overflow: hidden;
+        
+            display: grid; 
+            /* 2. Definimos las columnas de la cuadrícula */
+            /* Aquí creamos 3 columnas, cada una con un ancho de 30%.
+            Serán 3 columnas de igual ancho. */
+            grid-template-columns:  60% 40% ;
+            /* 3. Definimos las filas de la cuadrícula */
+            /* Creamos 2 filas. La primera tendrá una altura de 150px y la segunda de 100px. */
+            grid-template-rows: 300px ; 
+            /* 4. Definimos el espacio entre los elementos de la cuadrícula */
+            /* 'gap' es la forma abreviada de grid-gap.
+            Establece un espacio de 20px entre las filas y 20px entre las columnas.  Se puede usar grid-row-gap y grid-column-gap para espacios específicos*/
+            gap: 20px; 
+         
+            }
+
+/*  */
+        .contenido-principal {
+            width: 100%; 
+            padding: 20px; 
+            box-sizing: border-box; 
+            background: white; }
+        .barra-lateral { 
+            width: 100%; 
+            padding: 20px; 
+            box-sizing: border-box; 
+            background: #eceaea; }
+        .full-content { width: 100%; 
+            padding: 20px; 
+            box-sizing: border-box; 
+            background: white; }
+
+
+        footer { 
+            
+            position: absolute;
+            bottom: 0;
+            width: 100%;           
+            background: #333; 
+            color: white; 
+            text-align: center; 
+            padding: 10px 0; 
+            margin-top: 20px;
+         }
